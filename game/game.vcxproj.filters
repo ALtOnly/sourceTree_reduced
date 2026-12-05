@@ -1,0 +1,1125 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{12ac07f6-71f1-4ac4-a7b4-af3d1b7c4da2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\bgame">
+      <UniqueIdentifier>{0af5482a-5a4a-428a-89cb-ed3524b39de6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\bgame\str">
+      <UniqueIdentifier>{7127b21d-40cf-450d-ad20-1b66f2adb48c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\bgame\cvar">
+      <UniqueIdentifier>{d29c6230-89c4-4eaa-9f55-2112357b4680}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\omnibot">
+      <UniqueIdentifier>{c2b6395c-2993-432f-a308-014a620a288f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\omnibot\common">
+      <UniqueIdentifier>{277d9068-f781-43d1-86e7-e8cbf56d6465}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\omnibot\et">
+      <UniqueIdentifier>{bfc136f4-089f-442c-9bf1-8947f18a1e1a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\game">
+      <UniqueIdentifier>{2d0297a5-4dc5-4267-b59b-104c935e9fee}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\game\cmd">
+      <UniqueIdentifier>{2b589ab4-f89f-4628-8f24-8081e996aea1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\game\str">
+      <UniqueIdentifier>{34c7f555-5e23-4253-85bd-861691f5c836}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\game\cvar">
+      <UniqueIdentifier>{e5400385-f35d-4267-aac9-b40aece86b13}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{c61196f8-7bd5-463c-84c2-cc50a7e050c5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\bgame">
+      <UniqueIdentifier>{7c2615a2-8aa3-4549-8d59-b564680edf1c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\bgame\win32">
+      <UniqueIdentifier>{a0b553a2-e64e-4055-a46c-fea4c545f34a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\bgame\str">
+      <UniqueIdentifier>{548ce81f-8c23-4dc1-85d3-2bbc269b3b39}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\bgame\cvar">
+      <UniqueIdentifier>{60d5d1f7-7ff0-4a59-b9b4-3f1f46cf98bd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\game">
+      <UniqueIdentifier>{b56786ef-9ad1-4171-afbc-d3da04f05924}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\game\cmd">
+      <UniqueIdentifier>{98de1adf-b80b-4134-a6b7-4359dc831e96}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\game\str">
+      <UniqueIdentifier>{f684b5e2-9745-4c04-89cf-10cb54cae6aa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\game\cvar">
+      <UniqueIdentifier>{627386d3-85e8-4d87-a01e-5256d757ba2a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\omnibot">
+      <UniqueIdentifier>{9cce0814-1ac0-437f-836d-b547fe391342}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\omnibot\win32">
+      <UniqueIdentifier>{b5bf3f99-2421-4545-aa0d-c58abfaa792b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\omnibot\common">
+      <UniqueIdentifier>{6d2fc1eb-7027-427d-90e5-13878e70e77d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\omnibot\et">
+      <UniqueIdentifier>{8fc964a0-3e65-4fc4-bce6-562d2898e9cd}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\bgame\bg_attack2.h">
+      <Filter>Header Files\bgame</Filter>
+    </ClInclude>
+    <ClInclude Include="..\bgame\bg_jaymod.h">
+      <Filter>Header Files\bgame</Filter>
+    </ClInclude>
+    <ClInclude Include="..\bgame\bg_local.h">
+      <Filter>Header Files\bgame</Filter>
+    </ClInclude>
+    <ClInclude Include="..\bgame\bg_molotov.h">
+      <Filter>Header Files\bgame</Filter>
+    </ClInclude>
+    <ClInclude Include="..\bgame\bg_public.h">
+      <Filter>Header Files\bgame</Filter>
+    </ClInclude>
+    <ClInclude Include="..\bgame\Engine.h">
+      <Filter>Header Files\bgame</Filter>
+    </ClInclude>
+    <ClInclude Include="..\bgame\impl.h">
+      <Filter>Header Files\bgame</Filter>
+    </ClInclude>
+    <ClInclude Include="..\bgame\Logger.h">
+      <Filter>Header Files\bgame</Filter>
+    </ClInclude>
+    <ClInclude Include="..\bgame\NewAllocator.h">
+      <Filter>Header Files\bgame</Filter>
+    </ClInclude>
+    <ClInclude Include="..\bgame\Process.h">
+      <Filter>Header Files\bgame</Filter>
+    </ClInclude>
+    <ClInclude Include="..\bgame\q_shared.h">
+      <Filter>Header Files\bgame</Filter>
+    </ClInclude>
+    <ClInclude Include="..\bgame\SampledStat.h">
+      <Filter>Header Files\bgame</Filter>
+    </ClInclude>
+    <ClInclude Include="..\bgame\surfaceflags.h">
+      <Filter>Header Files\bgame</Filter>
+    </ClInclude>
+    <ClInclude Include="..\bgame\str\PairDump.h">
+      <Filter>Header Files\bgame\str</Filter>
+    </ClInclude>
+    <ClInclude Include="..\bgame\str\public.h">
+      <Filter>Header Files\bgame\str</Filter>
+    </ClInclude>
+    <ClInclude Include="..\bgame\str\util.h">
+      <Filter>Header Files\bgame\str</Filter>
+    </ClInclude>
+    <ClInclude Include="..\bgame\cvar\Cvar.h">
+      <Filter>Header Files\bgame\cvar</Filter>
+    </ClInclude>
+    <ClInclude Include="..\bgame\cvar\impl.h">
+      <Filter>Header Files\bgame\cvar</Filter>
+    </ClInclude>
+    <ClInclude Include="..\bgame\cvar\public.h">
+      <Filter>Header Files\bgame\cvar</Filter>
+    </ClInclude>
+    <ClInclude Include="..\omnibot\common\Base_Messages.h">
+      <Filter>Header Files\omnibot\common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\omnibot\common\BotExports.h">
+      <Filter>Header Files\omnibot\common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\omnibot\common\Functions_Bot.h">
+      <Filter>Header Files\omnibot\common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\omnibot\common\IEngineInterface.h">
+      <Filter>Header Files\omnibot\common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\omnibot\common\MessageHelper.h">
+      <Filter>Header Files\omnibot\common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\omnibot\common\Omni-Bot.h">
+      <Filter>Header Files\omnibot\common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\omnibot\common\Omni-Bot_BasicTypes.h">
+      <Filter>Header Files\omnibot\common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\omnibot\common\Omni-Bot_BitFlags.h">
+      <Filter>Header Files\omnibot\common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\omnibot\common\Omni-Bot_Color.h">
+      <Filter>Header Files\omnibot\common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\omnibot\common\Omni-Bot_Events.h">
+      <Filter>Header Files\omnibot\common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\omnibot\common\Omni-Bot_Types.h">
+      <Filter>Header Files\omnibot\common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\omnibot\et\ET_Config.h">
+      <Filter>Header Files\omnibot\et</Filter>
+    </ClInclude>
+    <ClInclude Include="..\omnibot\et\ET_Messages.h">
+      <Filter>Header Files\omnibot\et</Filter>
+    </ClInclude>
+    <ClInclude Include="..\omnibot\et\g_etbot_interface.h">
+      <Filter>Header Files\omnibot\et</Filter>
+    </ClInclude>
+    <ClInclude Include="AbstractBulletModel.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="AbstractBulletVolume.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="AbstractHitModel.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="AbstractHitVolume.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="AbstractStateHitModel.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="AdminLog.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="AdvancedHitModel.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="AlignedCuboidHV.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="BasicHitModel.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="CensorDB.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="Client.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="Database.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="Entity.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="EntityBulletModel.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="EntityHitModel.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="EtmainBulletModel.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="EtmainHitModel.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="etpro_mdx.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="etpro_mdx_lut.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="g_etbot_interface.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="g_jaymod.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="g_local.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="g_molotov.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="g_public.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="g_team.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="Level.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="LevelDB.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="MapDB.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="MapEntity.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="MapEntityList.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="MapRecord.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="MuzzleBulletModel.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="OrientedCuboidHV.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="OrientedHitModel.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="Privilege.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="PrivilegeSet.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="SEngine.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="SingleBulletVolume.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="StandardHitModel.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="TraceContext.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="User.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="UserDB.h">
+      <Filter>Header Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\About.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\AbstractBuiltin.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\AbstractCommand.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\AdminTest.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Ban.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\BanInfo.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\BanList.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\BanUser.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\CancelVote.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Chicken.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\CrazyGravity.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\CryBaby.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\DbLoad.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\DbSave.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Disorient.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Finger.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Fling.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Flinga.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\FTime.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Glow.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Help.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\impl.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Kick.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Launch.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Launcha.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\LevAdd.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\LevDelete.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\LevEdit.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\LevInfo.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\LevList.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\ListPlayers.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Lock.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Lol.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\LsPlayers.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Mute.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\News.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\NextMap.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Orient.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Page.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Pants.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\PanzerWar.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Pause.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Pip.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Pop.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\public.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\PutTeam.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Rename.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Reset.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\ResetmyXp.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\ResetXp.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Restart.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Revive.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Seen.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\SetLevel.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Shake.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Shuffle.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Slap.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Smite.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\SniperWar.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Spec.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Spec999.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Splat.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Splata.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Status.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Swap.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Throw.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Throwa.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Time.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Unban.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Unlock.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Unmute.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Unpause.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\Uptime.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\UserDelete.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\UserEdit.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\UserInfo.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\UserList.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="cmd\util.h">
+      <Filter>Header Files\game\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="str\impl.h">
+      <Filter>Header Files\game\str</Filter>
+    </ClInclude>
+    <ClInclude Include="str\public.h">
+      <Filter>Header Files\game\str</Filter>
+    </ClInclude>
+    <ClInclude Include="str\util.h">
+      <Filter>Header Files\game\str</Filter>
+    </ClInclude>
+    <ClInclude Include="cvar\Cvar.h">
+      <Filter>Header Files\game\cvar</Filter>
+    </ClInclude>
+    <ClInclude Include="cvar\impl.h">
+      <Filter>Header Files\game\cvar</Filter>
+    </ClInclude>
+    <ClInclude Include="cvar\public.h">
+      <Filter>Header Files\game\cvar</Filter>
+    </ClInclude>
+    <ClInclude Include="cvar\util.h">
+      <Filter>Header Files\game\cvar</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\bgame\bg_entity_event.h.inc">
+      <Filter>Header Files\bgame</Filter>
+    </None>
+    <None Include="..\bgame\bg_entity_event.cpp.inc">
+      <Filter>Source Files\bgame</Filter>
+    </None>
+    <None Include="game.def" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\bgame\bg_animation.cpp">
+      <Filter>Source Files\bgame</Filter>
+    </ClCompile>
+    <ClCompile Include="..\bgame\bg_animgroup.cpp">
+      <Filter>Source Files\bgame</Filter>
+    </ClCompile>
+    <ClCompile Include="..\bgame\bg_attack2.cpp">
+      <Filter>Source Files\bgame</Filter>
+    </ClCompile>
+    <ClCompile Include="..\bgame\bg_campaign.cpp">
+      <Filter>Source Files\bgame</Filter>
+    </ClCompile>
+    <ClCompile Include="..\bgame\bg_character.cpp">
+      <Filter>Source Files\bgame</Filter>
+    </ClCompile>
+    <ClCompile Include="..\bgame\bg_classes.cpp">
+      <Filter>Source Files\bgame</Filter>
+    </ClCompile>
+    <ClCompile Include="..\bgame\bg_jaymod.cpp">
+      <Filter>Source Files\bgame</Filter>
+    </ClCompile>
+    <ClCompile Include="..\bgame\bg_misc.cpp">
+      <Filter>Source Files\bgame</Filter>
+    </ClCompile>
+    <ClCompile Include="..\bgame\bg_molotov.cpp">
+      <Filter>Source Files\bgame</Filter>
+    </ClCompile>
+    <ClCompile Include="..\bgame\bg_pmove.cpp">
+      <Filter>Source Files\bgame</Filter>
+    </ClCompile>
+    <ClCompile Include="..\bgame\bg_slidemove.cpp">
+      <Filter>Source Files\bgame</Filter>
+    </ClCompile>
+    <ClCompile Include="..\bgame\bg_sscript.cpp">
+      <Filter>Source Files\bgame</Filter>
+    </ClCompile>
+    <ClCompile Include="..\bgame\bg_stats.cpp">
+      <Filter>Source Files\bgame</Filter>
+    </ClCompile>
+    <ClCompile Include="..\bgame\bg_tracemap.cpp">
+      <Filter>Source Files\bgame</Filter>
+    </ClCompile>
+    <ClCompile Include="..\bgame\Engine.cpp">
+      <Filter>Source Files\bgame</Filter>
+    </ClCompile>
+    <ClCompile Include="..\bgame\Logger.cpp">
+      <Filter>Source Files\bgame</Filter>
+    </ClCompile>
+    <ClCompile Include="..\bgame\Process.cpp">
+      <Filter>Source Files\bgame</Filter>
+    </ClCompile>
+    <ClCompile Include="..\bgame\q_math.cpp">
+      <Filter>Source Files\bgame</Filter>
+    </ClCompile>
+    <ClCompile Include="..\bgame\q_shared.cpp">
+      <Filter>Source Files\bgame</Filter>
+    </ClCompile>
+    <ClCompile Include="..\bgame\SampledStat.cpp">
+      <Filter>Source Files\bgame</Filter>
+    </ClCompile>
+    <ClCompile Include="..\bgame\win32\bg_cpu.cpp">
+      <Filter>Source Files\bgame\win32</Filter>
+    </ClCompile>
+    <ClCompile Include="..\bgame\win32\Process.cpp">
+      <Filter>Source Files\bgame\win32</Filter>
+    </ClCompile>
+    <ClCompile Include="..\bgame\str\PairDump.cpp">
+      <Filter>Source Files\bgame\str</Filter>
+    </ClCompile>
+    <ClCompile Include="..\bgame\str\util.cpp">
+      <Filter>Source Files\bgame\str</Filter>
+    </ClCompile>
+    <ClCompile Include="..\bgame\cvar\Cvar.cpp">
+      <Filter>Source Files\bgame\cvar</Filter>
+    </ClCompile>
+    <ClCompile Include="AbstractBulletModel.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="AbstractBulletVolume.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="AbstractHitModel.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="AbstractHitVolume.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="AbstractStateHitModel.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="AdminLog.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="AdvancedHitModel.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="AlignedCuboidHV.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="BasicHitModel.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="CensorDB.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="Client.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="Database.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="Engine.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="Entity.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="EntityBulletModel.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="EntityHitModel.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="EtmainBulletModel.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="EtmainHitModel.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="etpro_mdx.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_active.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_alarm.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_antilag.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_buddy_list.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_character.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_client.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_cmds.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_cmds_ext.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_combat.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_config.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_fireteams.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_items.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_jaymod.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_jaymod_utils.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_killingspree.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_main.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_match.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_mem.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_misc.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_missile.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_molotov.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_mover.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_multiview.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_props.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_referee.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_script.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_script_actions.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_session.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_spawn.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_stats.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_sv_entities.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_svcmds.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_syscalls.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_systemmsg.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_target.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_team.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_teammapdata.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_trigger.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_utils.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_vote.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="g_weapon.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="Level.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="LevelDB.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="MapDB.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="MapEntity.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="MapEntityList.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="MapRecord.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="MuzzleBulletModel.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="OrientedCuboidHV.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="OrientedHitModel.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="Privilege.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="PrivilegeSet.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="SEngine.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="SingleBulletVolume.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="StandardHitModel.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="static.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="TraceContext.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="User.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="UserDB.cpp">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\About.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\AbstractBuiltin.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\AbstractCommand.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\AdminTest.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Ban.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\BanInfo.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\BanList.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\BanUser.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\CancelVote.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Chicken.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\CrazyGravity.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\CryBaby.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\DbLoad.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\DbSave.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Disorient.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Finger.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Fling.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Flinga.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\FTime.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Glow.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Help.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Kick.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Launch.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Launcha.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\LevAdd.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\LevDelete.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\LevEdit.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\LevInfo.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\LevList.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\ListPlayers.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Lock.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Lol.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\LsPlayers.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Mute.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\News.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\NextMap.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Orient.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Page.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Pants.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\PanzerWar.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Pause.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Pip.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Pop.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\PutTeam.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Rename.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Reset.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\ResetmyXp.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\ResetXp.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Restart.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Revive.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Seen.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\SetLevel.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Shake.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Shuffle.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Slap.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Smite.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\SniperWar.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Spec.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Spec999.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Splat.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Splata.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Status.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Swap.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Throw.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Throwa.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Time.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Unban.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Unlock.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Unmute.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Unpause.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\Uptime.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\UserDelete.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\UserEdit.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\UserInfo.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\UserList.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="cmd\util.cpp">
+      <Filter>Source Files\game\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="str\util.cpp">
+      <Filter>Source Files\game\str</Filter>
+    </ClCompile>
+    <ClCompile Include="cvar\Cvar.cpp">
+      <Filter>Source Files\game\cvar</Filter>
+    </ClCompile>
+    <ClCompile Include="cvar\util.cpp">
+      <Filter>Source Files\game\cvar</Filter>
+    </ClCompile>
+    <ClCompile Include="..\omnibot\win32\loader.cpp">
+      <Filter>Source Files\omnibot\win32</Filter>
+    </ClCompile>
+    <ClCompile Include="..\omnibot\common\BotLoadLibrary.cpp">
+      <Filter>Source Files\omnibot\common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\omnibot\et\g_etbot_interface.cpp">
+      <Filter>Source Files\omnibot\et</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
